@@ -1,4 +1,4 @@
-# BIST teknik tarama — 2026-12-18 23:00 TSİ
+# BIST teknik tarama — 2026-12-21 15:08 TSİ
 
 Analiz edilen: 49 / 49 hisse · Kaynak: yahoo
 Referans işlem günü: 2026-12-18
@@ -7,15 +7,15 @@ Referans işlem günü: 2026-12-18
 
 | Gösterge | Kapanış | % | SMA200 üstü |
 | --- | --- | --- | --- |
-| BIST 100 | 11009.96 | 1.09 | hayır |
-| BIST 30 | 13918.5498 | 1.51 | hayır |
-| USD/TRY | 51.4143 | 0.31 | evet |
-| EUR/TRY | 54.969 | 0.39 | evet |
-| Brent petrol | 87.96 | -1.9 | hayır |
-| Altın (ons) | 3671.3999 | -1.69 | hayır |
-| S&P 500 | 7304.96 | 1.51 | hayır |
-| Nasdaq | 24834.2617 | 1.7 | hayır |
-| VIX | 17.56 | -13.84 | hayır |
+| BIST 100 | 11010.0 | 1.09 | hayır |
+| BIST 30 | 13918.5996 | 1.51 | hayır |
+| USD/TRY | 51.4376 | 0.06 | evet |
+| EUR/TRY | 55.1017 | -0.16 | evet |
+| Brent petrol | 87.88 | -2.38 | hayır |
+| Altın (ons) | 3660.8 | -0.46 | hayır |
+| S&P 500 | 7301.3301 | 1.46 | hayır |
+| Nasdaq | 24888.1797 | 1.92 | hayır |
+| VIX | 17.58 | 1.09 | hayır |
 
 ## Kurulumlar
 
@@ -40,7 +40,7 @@ Referans işlem günü: 2026-12-18
 | ASTOR | 162.1 | 2.99 | karisik | 51.8 | 156.24 | 161.37 | 242.18 | 5.8 | 0.78 |  |
 | BIMAS | 390.5 | -0.45 | karisik | 58.6 | 372.8 | 376.14 | 377.29 | 2.72 | 1.35 | L3'e yakın: 20 günlük zirveye %2'den az mesafe |
 | BRSAN | 694.5 | -0.36 | yukselis | 59.7 | 664.2 | 655.28 | 604.88 | 3.51 | 0.92 | L3'e yakın: 20 günlük zirveye %2'den az mesafe |
-| CCOLA | 80.3 | 0.12 | karisik | 53.9 | 78.96 | 77.7 | 78.73 | 3.24 | 0.65 |  |
+| CCOLA | 80.3 | 0.12 | karisik | 53.9 | 78.96 | 77.7 | 78.73 | 3.24 | 0.7 |  |
 | CIMSA | 40.9 | 0.59 | karisik | 57.0 | 39.12 | 39.84 | 46.33 | 2.87 | 0.94 | L3'e yakın: 20 günlük zirveye %2'den az mesafe |
 | DOAS | 103.9 | -0.76 | dusus | 34.7 | 109.65 | 122.69 | 156.79 | 3.55 | 1.08 | S3'e yakın: 20 günlük dibe %2'den az mesafe |
 | DOHOL | 17.7 | -0.95 | karisik | 65.3 | 15.49 | 16.46 | 20.1 | 3.78 | 1.29 |  |
@@ -64,12 +64,12 @@ Referans işlem günü: 2026-12-18
 | PETKM | 14.81 | 0.95 | dusus | 43.1 | 14.79 | 16.56 | 19.87 | 3.52 | 0.85 |  |
 | PGSUS | 167.9 | 1.39 | karisik | 70.1 | 154.16 | 144.25 | 161.47 | 3.41 | 1.2 | S2'ye yakın: RSI 70-75 arasında |
 | SAHOL | 74.3 | 0.61 | dusus | 40.4 | 75.02 | 80.94 | 89.64 | 2.95 | 0.72 |  |
-| SASA | 1.28 | 2.4 | dusus | 35.7 | 1.35 | 1.52 | 2.28 | 4.77 | 3.15 |  |
+| SASA | 1.28 | 2.4 | dusus | 35.7 | 1.35 | 1.52 | 2.28 | 4.77 | 1.29 |  |
 | SISE | 30.78 | 1.25 | dusus | 44.8 | 30.8 | 33.38 | 40.87 | 3.09 | 0.68 |  |
 | SOKM | 35.84 | 0.28 | dusus | 30.2 | 36.92 | 46.03 | 51.06 | 3.55 | 0.61 |  |
 | TABGD | 166.0 | -0.36 | dusus | 36.8 | 171.95 | 186.74 | 231.3 | 3.72 | 1.08 | S3'e yakın: 20 günlük dibe %2'den az mesafe |
 | TAVHL | 284.25 | -0.61 | yukselis | 48.5 | 287.0 | 283.06 | 279.85 | 3.32 | 0.6 | L1'e yakın: yükseliş trendinde SMA20'ye %4 mesafede |
-| TCELL | 82.55 | 2.04 | dusus | 48.9 | 81.6 | 86.54 | 97.97 | 3.33 | 1.1 |  |
+| TCELL | 82.55 | 2.04 | dusus | 48.9 | 81.6 | 86.54 | 97.97 | 3.33 | 1.11 |  |
 | THYAO | 337.75 | 2.04 | karisik | 65.3 | 320.48 | 300.88 | 304.8 | 2.86 | 0.83 | L3'e yakın: 20 günlük zirveye %2'den az mesafe |
 | TOASO | 288.0 | 0.26 | karisik | 68.3 | 259.21 | 246.18 | 277.37 | 3.98 | 0.9 | L3'e yakın: 20 günlük zirveye %2'den az mesafe |
 | TRALT | 33.12 | -2.7 | dusus | 39.0 | 34.81 | 36.95 | 44.7 | 4.6 | 0.95 |  |
