@@ -1,4 +1,4 @@
-# BIST teknik tarama — 2026-12-23 23:53 TSİ
+# BIST teknik tarama — 2026-12-24 14:48 TSİ
 
 Analiz edilen: 49 / 49 hisse · Kaynak: yahoo
 Referans işlem günü: 2026-12-23
@@ -7,15 +7,15 @@ Referans işlem günü: 2026-12-23
 
 | Gösterge | Kapanış | % | SMA200 üstü |
 | --- | --- | --- | --- |
-| BIST 100 | 10949.4297 | -1.34 | hayır |
-| BIST 30 | 13892.7305 | -1.15 | hayır |
-| USD/TRY | 51.4762 | 0.03 | evet |
-| EUR/TRY | 55.0683 | -0.09 | evet |
-| Brent petrol | 88.57 | -5.68 | hayır |
-| Altın (ons) | 3631.0 | 0.66 | hayır |
-| S&P 500 | 7373.02 | 0.32 | hayır |
-| Nasdaq | 24998.5312 | -0.07 | hayır |
-| VIX | 15.83 | -6.88 | hayır |
+| BIST 100 | 10949.4004 | 0.18 | hayır |
+| BIST 30 | 13892.7002 | 0.27 | hayır |
+| USD/TRY | 51.6246 | 0.27 | evet |
+| EUR/TRY | 55.2284 | -0.05 | evet |
+| Brent petrol | 88.29 | -2.6 | hayır |
+| Altın (ons) | 3661.0 | 1.17 | hayır |
+| S&P 500 | 7378.4399 | 0.82 | hayır |
+| Nasdaq | 25028.9609 | 1.14 | hayır |
+| VIX | 15.59 | -0.57 | hayır |
 
 ## Kurulumlar
 
@@ -61,7 +61,7 @@ Referans işlem günü: 2026-12-23
 | KRDMD | 34.46 | -0.35 | dusus | 40.3 | 35.44 | 37.31 | 39.22 | 3.37 | 0.86 | S3'e yakın: 20 günlük dibe %2'den az mesafe |
 | MAVI | 25.14 | 0.64 | dusus | 25.8 | 28.62 | 32.35 | 38.05 | 4.31 | 0.76 | S3'e yakın: 20 günlük dibe %2'den az mesafe |
 | MGROS | 403.5 | 0.12 | dusus | 41.8 | 406.6 | 430.31 | 558.84 | 2.88 | 0.98 |  |
-| MPARK | 441.25 | -0.56 | karisik | 53.2 | 434.23 | 425.19 | 432.81 | 3.01 | 0.8 |  |
+| MPARK | 441.25 | -0.56 | karisik | 53.2 | 434.23 | 425.19 | 432.81 | 3.01 | 0.89 |  |
 | OYAKC | 16.41 | -3.47 | dusus | 37.6 | 17.36 | 18.02 | 20.54 | 3.71 | 0.93 |  |
 | PETKM | 14.63 | 1.11 | dusus | 42.0 | 14.76 | 16.2 | 19.81 | 3.49 | 1.0 |  |
 | PGSUS | 168.1 | 2.0 | karisik | 64.6 | 156.49 | 146.33 | 161.27 | 3.47 | 0.85 |  |
