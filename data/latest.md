@@ -1,4 +1,4 @@
-# BIST teknik tarama — 2026-12-25 23:50 TSİ
+# BIST teknik tarama — 2026-12-28 16:32 TSİ
 
 Analiz edilen: 49 / 49 hisse · Kaynak: yahoo
 Referans işlem günü: 2026-12-25
@@ -7,15 +7,15 @@ Referans işlem günü: 2026-12-25
 
 | Gösterge | Kapanış | % | SMA200 üstü |
 | --- | --- | --- | --- |
-| BIST 100 | 11073.5098 | -0.19 | hayır |
-| BIST 30 | 14020.5303 | -0.36 | hayır |
-| USD/TRY | 51.6111 | -0.01 | evet |
-| EUR/TRY | 55.2061 | 0.2 | evet |
-| Brent petrol | 90.8 | 0.17 | hayır |
-| Altın (ons) | 3646.7 | 0.78 | hayır |
+| BIST 100 | 11073.5 | -0.19 | hayır |
+| BIST 30 | 14071.0996 | 1.28 | hayır |
+| USD/TRY | 51.6506 | 0.07 | evet |
+| EUR/TRY | 55.1826 | 0.15 | evet |
+| Brent petrol | 88.57 | -2.46 | hayır |
+| Altın (ons) | 3599.1001 | -1.31 | hayır |
 | S&P 500 | 7430.9302 | 0.71 | evet |
 | Nasdaq | 25187.1504 | 0.63 | hayır |
-| VIX | 14.82 | -5.48 | hayır |
+| VIX | 17.07 | 15.18 | hayır |
 
 ## Kurulumlar
 
@@ -48,7 +48,7 @@ Referans işlem günü: 2026-12-25
 | CCOLA | 76.35 | -0.07 | dusus | 44.8 | 79.03 | 77.14 | 78.95 | 3.13 | 0.25 |  |
 | CIMSA | 37.54 | -0.53 | dusus | 37.9 | 39.29 | 39.69 | 46.13 | 3.08 | 0.61 | S3'e yakın: 20 günlük dibe %2'den az mesafe |
 | DOAS | 94.9 | -2.92 | dusus | 27.1 | 106.02 | 118.26 | 155.09 | 3.72 | 1.14 |  |
-| DOHOL | 18.76 | 2.23 | karisik | 71.6 | 16.26 | 16.45 | 20.06 | 3.49 | 0.56 | S2'ye yakın: RSI 70-75 arasında |
+| DOHOL | 18.76 | 2.23 | karisik | 71.6 | 16.26 | 16.45 | 20.06 | 3.52 | 0.56 | S2'ye yakın: RSI 70-75 arasında |
 | EKGYO | 14.54 | -0.55 | dusus | 33.6 | 15.13 | 16.64 | 18.97 | 3.31 | 0.31 | S3'e yakın: 20 günlük dibe %2'den az mesafe |
 | ENJSA | 104.7 | -0.29 | dusus | 46.6 | 104.71 | 110.37 | 111.29 | 2.81 | 0.2 |  |
 | ENKAI | 78.8 | -0.25 | karisik | 51.2 | 78.3 | 78.48 | 88.55 | 2.68 | 0.26 |  |
