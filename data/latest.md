@@ -1,4 +1,4 @@
-# BIST teknik tarama — 2026-12-30 15:06 TSİ
+# BIST teknik tarama — 2026-12-31 00:40 TSİ
 
 Analiz edilen: 49 / 49 hisse · Kaynak: yahoo
 Referans işlem günü: 2026-12-29
@@ -9,13 +9,13 @@ Referans işlem günü: 2026-12-29
 | --- | --- | --- | --- |
 | BIST 100 | 11475.9004 | 3.92 | hayır |
 | BIST 30 | 14570.0996 | 4.2 | hayır |
-| USD/TRY | 51.6973 | 0.08 | evet |
-| EUR/TRY | 54.9632 | -0.36 | evet |
-| Brent petrol | 84.99 | -4.9 | hayır |
-| Altın (ons) | 3554.6001 | -0.27 | hayır |
-| S&P 500 | 7393.3999 | -0.34 | hayır |
-| Nasdaq | 24936.3301 | -0.61 | hayır |
-| VIX | 15.66 | 0.71 | hayır |
+| USD/TRY | 51.6975 | 0.08 | evet |
+| EUR/TRY | 54.8772 | -0.51 | evet |
+| Brent petrol | 85.1 | -4.78 | hayır |
+| Altın (ons) | 3532.3999 | -0.89 | hayır |
+| S&P 500 | 7331.4399 | -0.84 | hayır |
+| Nasdaq | 24729.8184 | -0.83 | hayır |
+| VIX | 16.82 | 8.17 | hayır |
 
 ## Kurulumlar
 
