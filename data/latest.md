@@ -1,4 +1,4 @@
-# BIST teknik tarama — 2027-01-01 16:02 TSİ
+# BIST teknik tarama — 2027-01-02 00:49 TSİ
 
 Analiz edilen: 49 / 49 hisse · Kaynak: yahoo
 Referans işlem günü: 2026-12-31
